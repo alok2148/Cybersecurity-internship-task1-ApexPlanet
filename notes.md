@@ -76,9 +76,3 @@ openssl enc -d -aes-256-cbc -in message.enc -out decrypted.txt
 - **Nmap** – scans networks for open ports and running services (`nmap -sV <target-IP>`).
 - **Burp Suite** – intercepting web proxy for analyzing/modifying HTTP requests.
 - **Netcat** – simple tool for reading/writing data across network connections (`nc -lvp 4444`).
-
-## Deliverables Completed
-
-- [x] Lab Setup Report with screenshots (Kali Linux, Metasploitable2, Wireshark capture)
-- [x] GitHub repo with notes and Linux cheat-sheet
-- [x] 5-minute video walkthrough of lab setup
