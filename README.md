@@ -1,1 +1,0 @@
-# Cybersecurity-internship-task1-ApexPlanet
